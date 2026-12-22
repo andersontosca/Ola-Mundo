@@ -1,2 +1,2 @@
-# Ola Mundo
-Projeto aula 5 Guanabara
+# Olá, Mundo!
+Projeto realizado em sala, na aula 5 do Gustavo Guanabara.
